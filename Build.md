@@ -18,7 +18,7 @@ in the table below.
 
 | executable name | description |
 | --------------- | ----------- |
-| hipsparse-test    | runs Google Tests to test the library |
+| hipsparse-test    | run Google Tests to test the library |
 | example-coomv   | example C code calling hipsparseDcoomv function |
 | example-csrmv   | example C code calling hipsparseDcsrmv function |
 | example-ellmv   | example C code calling hipsparseDellmv function |
