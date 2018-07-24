@@ -7,8 +7,10 @@ Common uses of install.sh are in the table below.
 | ------------------ | ----------- |
 | `./install.sh -h` | Help information. |
 | `./install.sh -d` | Build dependencies and library in your local directory. The -d flag only needs to be used once. For subsequent invocations of install.sh it is not necessary to rebuild the dependencies. |
-| `./install.sh` | Build library in your local directory. It is assumed dependencies have been built |
+| `./install.sh` | Build library in your local directory. It is assumed dependencies have been built. |
 | `./install.sh -i` | Build library, then build and install hipSPARSE package. You will be prompted for sudo access. It is expected that if you want to install for all users you use the -i flag. If you want to keep hipSPARSE in your local directory, you do not need the -i flag. |
+| `./install.sh --cuda` | Build library in your local directory using cuSPARSE backend. It is assumed dependencies have been built. |
+| `./install.sh -d --cuda` | Build dependencies and library in your local directory using cuSPARSE backend. |
 
 
 ## Build library and client using install.sh
