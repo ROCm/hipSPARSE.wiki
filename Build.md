@@ -36,6 +36,7 @@ Note that the client requires additional dependencies not needed by the library.
 | `./install.sh -c` | Build library and client in your local directory. It is assumed the dependencies have been built. |
 | `./install.sh -idc` | Build dependencies, build the library, build the client, then build and install the hipSPARSE package. You will be prompted for sudo access. It is expected that if you want to install for all users you use the -i flag. If you want to keep hipSPARSE in your local directory, you do not need the -i flag. |
 | `./install.sh -ic` | Build and install hipSPARSE package and build the client. You will be prompted for sudo access. It is expected that if you want to install for all users you use the -i flag. If you want to keep hipSPARSE in your local directory, you do not need the -i flag. |
+Note: Adding the `--cuda` flag will run the script using cuSPARSE backend.
 
 
 
