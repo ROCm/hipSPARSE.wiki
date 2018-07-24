@@ -51,10 +51,16 @@ Install one-liners cmake:
 * Ubuntu: `sudo apt install cmake-qt-gui`
 * Fedora: `sudo dnf install cmake-gui`
 
-#### rocSPARSE
-hipSPARSE is based on [rocSPARSE](https://github.com/ROCmSoftwarePlatform/rocSPARSE). Currently, while rocSPARSE is not available in the public ROCm repositories, you will have to install the package manually. The current alpha release package is available in `hipSPARSE/deps` directory. You can install it using
+#### rocSPARSE (HIP)
+HIP backend of hipSPARSE is based on [rocSPARSE](https://github.com/ROCmSoftwarePlatform/rocSPARSE). Currently, while rocSPARSE is not available in the public ROCm repositories, you will have to install the package manually. The current alpha release package is available in `hipSPARSE/deps` directory. You can install it using
 * Ubuntu: `sudo dpkg -i ./deps/rocsparse*.deb`
 * Fedura: currently not supported
+
+#### cuSPARSE (NVCC)
+NVCC backend of hipSPARSE is based on [cuSPARSE](https://developer.nvidia.com/cusparse). You can install it using
+* Ubuntu: `sudo apt install cuda-cusparse-<ver>`
+* Fedora: currently not supported
+
 
 #### Configure and build steps
 Example steps to build hipSPARSE:
