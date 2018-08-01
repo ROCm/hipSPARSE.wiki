@@ -41,6 +41,13 @@
 | hipsparseXhybmv | x | x | | | |
 
 
+#### Level 3
+| Function | single | double | single complex | double complex | half |
+| --- | --- | --- | --- | --- | --- |
+| hipsparseXcsrmm | x | x | | | |
+| hipsparseXcsrmm2 | x | x | | | |
+
+
 #### Conversion
 | Function | integer | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- | --- |
