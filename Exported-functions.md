@@ -57,6 +57,8 @@
 | hipsparseXcsr2ell | | x | x | | | |
 | hipsparseXcsr2hyb | | x | x | | | |
 | hipsparseXcoo2csr | x | | | | | |
+| hipsparseXell2csrNnz | x | | | | | |
+| hipsparseXell2csr | | x | x | | | |
 | hipsparseCreateIdentityPermutation | x | | | | | |
 | hipsparseXcsrsort_bufferSizeExt | x | | | | | |
 | hipsparseXcsrsort | x | | | | | |
