@@ -12,12 +12,21 @@
 | hipsparseGetPointerMode |
 | hipsparseCreateMatDescr |
 | hipsparseDestroyMatDescr |
+| hipsparseCopyMatDescr |
 | hipsparseSetMatIndexBase |
 | hipsparseGetMatIndexBase |
 | hipsparseSetMatType |
 | hipsparseGetMatType |
+| hipsparseSetMatFillMode |
+| hipsparseGetMatFillMode |
+| hipsparseSetMatDiagType |
+| hipsparseGetMatDiagType |
 | hipsparseCreateHybMatrix |
 | hipsparseDestroyHybMatrix |
+| hipsparseCreateCsrsv2Info |
+| hipsparseDestroyCsrsv2Info |
+| hipsparseCreateCsrilu02Info |
+| hipsparseDestroyCsrilu02Info |
 
 ## hipSPARSE includes the following Level 1, 2 and conversion functions
 
@@ -35,9 +44,11 @@
 #### Level 2
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
-| hipsparseXcoomv | x | x | | | |
 | hipsparseXcsrmv | x | x | | | |
-| hipsparseXellmv | x | x | | | |
+| hipsparseXcsrsv2\_bufferSize | x | x | | | |
+| hipsparseXcsrsv2\_bufferSizeExt | x | x | | | |
+| hipsparseXcsrsv2\_analysis | x | x | | | |
+| hipsparseXcsrsv2\_solve | x | x | | | |
 | hipsparseXhybmv | x | x | | | |
 
 
@@ -48,23 +59,28 @@
 | hipsparseXcsrmm2 | x | x | | | |
 
 
+#### Preconditioners
+| Function | single | double | single complex | double complex | half |
+| --- | --- | --- | --- | --- | --- |
+| hipsparseXcsrilu02\_bufferSize | x | x | | | |
+| hipsparseXcsrilu02\_bufferSizeExt | x | x | | | |
+| hipsparseXcsrilu02\_analysis | x | x | | | |
+| hipsparseXcsrilu02 | x | x | | | |
+
+
 #### Conversion
-| Function | integer | single | double | single complex | double complex | half |
-| --- | --- | --- | --- | --- | --- | --- |
-| hipsparseXcsr2coo | x | | | | | |
-| hipsparseXcsr2csc | | x | x | | | |
-| hipsparseXcsr2ellWidth | x | | | | | |
-| hipsparseXcsr2ell | | x | x | | | |
-| hipsparseXcsr2hyb | | x | x | | | |
-| hipsparseXcoo2csr | x | | | | | |
-| hipsparseXell2csrNnz | x | | | | | |
-| hipsparseXell2csr | | x | x | | | |
-| hipsparseCreateIdentityPermutation | x | | | | | |
-| hipsparseXcsrsort_bufferSizeExt | x | | | | | |
-| hipsparseXcsrsort | x | | | | | |
-| hipsparseXcoosort_bufferSizeExt | x | | | | | |
-| hipsparseXcoosortByRow | x | | | | | |
-| hipsparseXcoosortByColumn | x | | | | | |
+| Function | single | double | single complex | double complex | half |
+| --- | --- | --- | --- | --- | --- |
+| hipsparseXcsr2coo | | | | | |
+| hipsparseXcsr2csc | x | x | | | |
+| hipsparseXcsr2hyb | x | x | | | |
+| hipsparseXcoo2csr | | | | | |
+| hipsparseCreateIdentityPermutation | | | | | |
+| hipsparseXcsrsort_bufferSizeExt | | | | | |
+| hipsparseXcsrsort | | | | | |
+| hipsparseXcoosort_bufferSizeExt | | | | | |
+| hipsparseXcoosortByRow | | | | | |
+| hipsparseXcoosortByColumn | | | | | |
 
 
 ## Additional notes
