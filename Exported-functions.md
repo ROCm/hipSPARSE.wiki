@@ -59,6 +59,13 @@
 | hipsparseXcsrmm2 | x | x | | | |
 
 
+#### Extra
+| Function | single | double | single complex | double complex | half |
+| --- | --- | --- | --- | --- | --- |
+| hipsparseXcsrgemm | x | x | | | |
+| hipsparseXcsrgemm2 | x | x | | | |
+
+
 #### Preconditioners
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
@@ -76,6 +83,8 @@
 | hipsparseXcsr2hyb | x | x | | | |
 | hipsparseXcoo2csr | | | | | |
 | hipsparseCreateIdentityPermutation | | | | | |
+| hipsparseXcscsort_bufferSizeExt | | | | | |
+| hipsparseXcscsort | | | | | |
 | hipsparseXcsrsort_bufferSizeExt | | | | | |
 | hipsparseXcsrsort | | | | | |
 | hipsparseXcoosort_bufferSizeExt | | | | | |
