@@ -62,7 +62,10 @@
 #### Extra
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
+| hipsparseXcsrgemmNnz | | | | | |
 | hipsparseXcsrgemm | x | x | | | |
+| hipsparseXcsrgemm2\_bufferSizeExt | x | x | | | |
+| hipsparseXcsrgemm2Nnz | | | | | |
 | hipsparseXcsrgemm2 | x | x | | | |
 
 
