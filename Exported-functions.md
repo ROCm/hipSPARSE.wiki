@@ -33,57 +33,58 @@
 #### Level 1
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
-| hipsparseXaxpyi | x | x | | | |
-| hipsparseXdoti | x | x | | | |
-| hipsparseXgthr | x | x | | | |
-| hipsparseXgthrz | x | x | | | |
+| hipsparseXaxpyi | x | x | x |x | |
+| hipsparseXdoti | x | x |x |x | |
+| hipsparseXdotci |  |  |x |x | |
+| hipsparseXgthr | x | x | x|x | |
+| hipsparseXgthrz | x | x | x|x | |
 | hipsparseXroti | x | x | | | |
-| hipsparseXsctr | x | x | | | |
+| hipsparseXsctr | x | x | x|x | |
 
 
 #### Level 2
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
-| hipsparseXcsrmv | x | x | | | |
-| hipsparseXcsrsv2\_bufferSize | x | x | | | |
-| hipsparseXcsrsv2\_bufferSizeExt | x | x | | | |
-| hipsparseXcsrsv2\_analysis | x | x | | | |
-| hipsparseXcsrsv2\_solve | x | x | | | |
-| hipsparseXhybmv | x | x | | | |
+| hipsparseXcsrmv | x | x |x |x | |
+| hipsparseXcsrsv2\_bufferSize | x | x |x |x | |
+| hipsparseXcsrsv2\_bufferSizeExt | x | x |x |x | |
+| hipsparseXcsrsv2\_analysis | x | x |x |x | |
+| hipsparseXcsrsv2\_solve | x | x |x |x | |
+| hipsparseXhybmv | x | x |x |x | |
 
 
 #### Level 3
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
-| hipsparseXcsrmm | x | x | | | |
-| hipsparseXcsrmm2 | x | x | | | |
+| hipsparseXcsrmm | x | x |x |x | |
+| hipsparseXcsrmm2 | x | x |x |x | |
 
 
 #### Extra
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
 | hipsparseXcsrgemmNnz | | | | | |
-| hipsparseXcsrgemm | x | x | | | |
-| hipsparseXcsrgemm2\_bufferSizeExt | x | x | | | |
+| hipsparseXcsrgemm | x | x |x |x | |
+| hipsparseXcsrgemm2\_bufferSizeExt | x | x |x |x | |
 | hipsparseXcsrgemm2Nnz | | | | | |
-| hipsparseXcsrgemm2 | x | x | | | |
+| hipsparseXcsrgemm2 | x | x |x |x | |
 
 
 #### Preconditioners
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
-| hipsparseXcsrilu02\_bufferSize | x | x | | | |
-| hipsparseXcsrilu02\_bufferSizeExt | x | x | | | |
-| hipsparseXcsrilu02\_analysis | x | x | | | |
-| hipsparseXcsrilu02 | x | x | | | |
+| hipsparseXcsrilu02\_bufferSize | x | x |x |x | |
+| hipsparseXcsrilu02\_bufferSizeExt | x | x |x |x | |
+| hipsparseXcsrilu02\_analysis | x | x |x |x | |
+| hipsparseXcsrilu02 | x | x |x |x | |
 
 
 #### Conversion
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
 | hipsparseXcsr2coo | | | | | |
-| hipsparseXcsr2csc | x | x | | | |
-| hipsparseXcsr2hyb | x | x | | | |
+| hipsparseXcsr2csc | x | x |x |x | |
+| hipsparseXcsr2hyb | x | x |x |x | |
 | hipsparseXcoo2csr | | | | | |
 | hipsparseCreateIdentityPermutation | | | | | |
 | hipsparseXcscsort_bufferSizeExt | | | | | |
