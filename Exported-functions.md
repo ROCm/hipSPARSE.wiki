@@ -58,6 +58,9 @@
 | --- | --- | --- | --- | --- | --- |
 | hipsparseXcsrmm | x | x |x |x | |
 | hipsparseXcsrmm2 | x | x |x |x | |
+| hipsparseXcsrsm2_bufferSizeExt | x | x | x | x ||
+| hipsparseXcsrsm2_analysis |x|x|x|x||
+| hipsparseXcsrsm2_solve |x|x|x|x||
 
 
 #### Extra
@@ -77,6 +80,10 @@
 | hipsparseXcsrilu02\_bufferSizeExt | x | x |x |x | |
 | hipsparseXcsrilu02\_analysis | x | x |x |x | |
 | hipsparseXcsrilu02 | x | x |x |x | |
+| hipsparseXcsric02\_bufferSize | x | x |x |x | |
+| hipsparseXcsric02\_bufferSizeExt | x | x |x |x | |
+| hipsparseXcsric02\_analysis | x | x |x |x | |
+| hipsparseXcsric02 | x | x |x |x | |
 
 
 #### Conversion
@@ -86,6 +93,7 @@
 | hipsparseXcsr2csc | x | x |x |x | |
 | hipsparseXcsr2hyb | x | x |x |x | |
 | hipsparseXcoo2csr | | | | | |
+| hipsparseXhyb2csr | x | x |x |x | |
 | hipsparseCreateIdentityPermutation | | | | | |
 | hipsparseXcscsort_bufferSizeExt | | | | | |
 | hipsparseXcscsort | | | | | |
