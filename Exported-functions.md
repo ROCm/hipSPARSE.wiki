@@ -45,6 +45,7 @@
 #### Level 2
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
+| hipsparseXbsrmv | x | x | x | x | |
 | hipsparseXcsrmv | x | x |x |x | |
 | hipsparseXcsrsv2\_bufferSize | x | x |x |x | |
 | hipsparseXcsrsv2\_bufferSizeExt | x | x |x |x | |
@@ -66,6 +67,8 @@
 #### Extra
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
+| hipsparseXcsrgeamNnz | | | | | |
+| hipsparseXcsrgeam | x | x | x | x | |
 | hipsparseXcsrgemmNnz | | | | | |
 | hipsparseXcsrgemm | x | x |x |x | |
 | hipsparseXcsrgemm2\_bufferSizeExt | x | x |x |x | |
@@ -89,11 +92,21 @@
 #### Conversion
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
+| hipsparseXcsr2bsrNnz | | | | | |
+| hipsparseXcsr2bsr | x | x | x | x | |
+| hipsparseXbsr2csr | x | x | x | x | |
 | hipsparseXcsr2coo | | | | | |
 | hipsparseXcsr2csc | x | x |x |x | |
 | hipsparseXcsr2hyb | x | x |x |x | |
 | hipsparseXcoo2csr | | | | | |
 | hipsparseXhyb2csr | x | x |x |x | |
+| hipsparseXcsr2dense | x | x | x | x | |
+| hipsparseXdense2csr | x | x | x | x | |
+| hipsparseXcsc2dense | x | x | x | x | |
+| hipsparseXdense2csc | x | x | x | x | |
+| hipsparseXcsr2csr_compress | x | x | x | x | |
+| hipsparseXnnz | x | x | x | x | |
+| hipsparseXnnz_compress | x | x | x | x | |
 | hipsparseCreateIdentityPermutation | | | | | |
 | hipsparseXcscsort_bufferSizeExt | | | | | |
 | hipsparseXcscsort | | | | | |
