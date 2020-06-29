@@ -97,5 +97,5 @@ int main()
 First, paste above code into a file `hipsparseSaxpyi_example.cpp`.
 To compile `hipsparseSaxpyi_example.cpp`, a standard C++ compiler can be used (e.g. g++):
 ```
-g++ -O3 -o hipsparseSaxpyi_example hipsparseSaxpyi_example.cpp -D__HIP_PLATFORM_HCC__ -I/opt/rocm/include -L/opt/rocm/lib -lhipsparse -lhip_hcc
+g++ -O3 -o hipsparseSaxpyi_example hipsparseSaxpyi_example.cpp -D__HIP_PLATFORM_HCC__ -I/opt/rocm/include -L/opt/rocm/lib -lhipsparse -lamdhip64
 ```
