@@ -57,11 +57,13 @@
 #### Level 3
 | Function | single | double | single complex | double complex | half |
 | --- | --- | --- | --- | --- | --- |
+| hipsparseXbsrmm | x | x |x |x | |
 | hipsparseXcsrmm | x | x |x |x | |
 | hipsparseXcsrmm2 | x | x |x |x | |
 | hipsparseXcsrsm2_bufferSizeExt | x | x | x | x ||
 | hipsparseXcsrsm2_analysis |x|x|x|x||
 | hipsparseXcsrsm2_solve |x|x|x|x||
+| hipsparseXgemmi |x|x|x|x||
 
 
 #### Extra
